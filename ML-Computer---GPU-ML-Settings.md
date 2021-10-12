@@ -1,13 +1,18 @@
 # Config (Oct 2021)
 
 * Ubuntu 21.04, 
-* CUDA 11.2 (libcuda: a GPU user mode driver), 
+* CUDA 11.0 (libcuda: a GPU user mode driver), 
 * GPU Driver 460.91.03 (nvidia.ko: a kernel-mode driver)
 * Python 3.7 / 2.7.18
 
-# Test Cuda
+# Test
 
-`nvidia-smi`
+
+`
+# this will show the driver version
+# NOTE: the CUDA version is the one supported by the driver, not the one installed!
+nvidia-smi
+`
 
 Check CUDA version
 `nvcc --version`
@@ -34,3 +39,17 @@ CUDA 11 requires Driver 450+
 # TODO
 
 Upgrade OS
+
+# Re-install
+
+## driver
+
+```
+sudo nvidia-installer --uninstall
+sudo apt purge nvidia*
+sudo apt purge libnvidia*
+sudo apt autoremove
+```
+
+
+
