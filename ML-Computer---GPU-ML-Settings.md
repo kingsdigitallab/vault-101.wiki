@@ -35,11 +35,6 @@ CUDA 11 requires Driver 450+
 ## [CUDA -> cuDNN](https://docs.nvidia.com/deeplearning/cudnn/support-matrix/index.html)
 
 
-
-# TODO
-
-Upgrade OS
-
 # Re-install
 
 ## driver
@@ -76,3 +71,6 @@ Re-install:
 sudo apt install cuda-toolkit-11-1
 ```
 
+## pytorch
+
+See [official install page](https://pytorch.org/get-started/locally/)
