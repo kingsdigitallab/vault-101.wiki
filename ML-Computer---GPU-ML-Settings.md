@@ -1,8 +1,8 @@
 # Config (Oct 2021)
 
 * Ubuntu 21.04, 
-* CUDA 11.0 (libcuda: a GPU user mode driver), 
-* GPU Driver 460.91.03 (nvidia.ko: a kernel-mode driver)
+* CUDA 11.1 (libcuda: a GPU user mode driver), 
+* GPU Driver 470.63.01 (nvidia.ko: a kernel-mode driver)
 * Python 3.7 / 2.7.18
 
 # Test
@@ -44,12 +44,23 @@ Upgrade OS
 
 ## driver
 
+Uninstall
+
 ```
 sudo /usr/bin/nvidia-uninstall
 sudo nvidia-installer --uninstall
 sudo apt purge --remove "*nvidia*"
 sudo apt autoremove
 sudo apt autoclean
+```
+
+Re-install
+
+```
+# check available drivers
+ubuntu-drivers devices
+# install recommended driver
+sudo ubuntu-drivers autoinstall
 ```
 
 ## cuda
@@ -59,4 +70,9 @@ sudo /usr/local/cuda-10.2/bin/cuda-uninstaller
 sudo rm -rf /usr/local/cuda*
 ```
 
+Re-install:
+
+```
+sudo apt install cuda-toolkit-11-1
+```
 
