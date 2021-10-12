@@ -8,11 +8,11 @@
 # Test
 
 
-`
+```
 # this will show the driver version
 # NOTE: the CUDA version is the one supported by the driver, not the one installed!
 nvidia-smi
-`
+```
 
 Check CUDA version
 `nvcc --version`
