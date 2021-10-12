@@ -1,9 +1,9 @@
 # Config (Oct 2021)
 
-* Ubuntu 18.04.5, 
+* Ubuntu 21.04, 
 * CUDA 11.2 (libcuda: a GPU user mode driver), 
 * GPU Driver 460.91.03 (nvidia.ko: a kernel-mode driver)
-* Python 3.7 / 2.7.17
+* Python 3.7 / 2.7.18
 
 # Test Cuda
 
