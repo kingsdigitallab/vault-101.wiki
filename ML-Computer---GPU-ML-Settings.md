@@ -15,7 +15,7 @@
 
 [PyTorch](https://pytorch.org/get-started/locally/) 1.8.2 to 1.9.1: CUDA 10.2 / 11.1
 
-[TensorFlow](https://www.tensorflow.org/install/gpu) 2.5+: CUDA 11.2 (requires driver 450.80.02+ & cuDNN 8.1.0+)
+[TensorFlow](https://www.tensorflow.org/install/source#gpu) 2.6: CUDA 11.2
 
 ## [CUDA -> Driver](https://docs.nvidia.com/deploy/cuda-compatibility/#use-the-right-compat-package)
 
