@@ -45,11 +45,18 @@ Upgrade OS
 ## driver
 
 ```
+sudo /usr/bin/nvidia-uninstall
 sudo nvidia-installer --uninstall
-sudo apt purge nvidia*
-sudo apt purge libnvidia*
+sudo apt purge --remove "*nvidia*"
 sudo apt autoremove
+sudo apt autoclean
 ```
 
+## cuda
+
+```
+sudo /usr/local/cuda-10.2/bin/cuda-uninstaller
+sudo rm -rf /usr/local/cuda*
+```
 
 
