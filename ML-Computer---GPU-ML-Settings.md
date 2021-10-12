@@ -9,13 +9,19 @@
 
 `nvidia-smi`
 
+Check CUDA version
+`nvcc --version`
+
+Check cudnn version:
+`cat /usr/local/cuda/include/cudnn.h | grep CUDNN_MAJOR -A 2`
+
 # Dependency chain
 
 ## ML Frameworks -> CUDA
 
-[PyTorch](https://pytorch.org/get-started/locally/) 1.8.2 to 1.9.1: CUDA 10.2 / 11.1
+[PyTorch](https://pytorch.org/get-started/locally/) 1.8.2 (LTS) to 1.9.1: CUDA 10.2 / 11.1
 
-[TensorFlow](https://www.tensorflow.org/install/source#gpu) 2.6: CUDA 11.2
+[TensorFlow](https://www.tensorflow.org/install/source#gpu) 2.5-6: CUDA 11.2 -> cuDNN 8.1
 
 ## [CUDA -> Driver](https://docs.nvidia.com/deploy/cuda-compatibility/#use-the-right-compat-package)
 
